@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>HINDO Workshop</title>
+		<meta name="description" content="HINDO Homepage">
+		<meta name="keywords" content="HINDO - Homepage">
+		<meta charset="utf-8">
+
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!-- Livraria Bootstrap -->
+		<link rel="stylesheet" type="text/css" href="assets/bootstrap/css/bootstrap.min.css">
+		<!-- Livraria de animação com o scroll -->
+		<link rel="icon" type="image/png" href="img/favicon.png">
+		<link rel="stylesheet" type="text/css" href="assets/aos/css/aos.css">
+		<link rel="stylesheet" type="text/css" href="assets/fontawesome/css/all.min.css">
+
+		<link rel="stylesheet" type="text/css" href="css/style.css">
+	</head>
+	<body>
+		<header>
+			<div class="nav" id="navbar">
+					<div class="logo-row">
+							<img src="img/logo-left.svg" class="logo-left">
+							<img src="img/logo-right.svg" class="logo-right">
+							<img src="img/logo.svg" class="logo">
+					
+					</div>
+					<div class="menu-list">
+						<ul class="menu">
+							<li class="about-item"><a href="#about-section" class="slot-word" aria-label="About" target="_self" title="ABOUT">
+									<span class="slot-letter" style="--i:0"><span>A</span><span>A</span></span>
+									<span class="slot-letter" style="--i:1"><span>B</span><span>B</span></span>
+									<span class="slot-letter" style="--i:2"><span>O</span><span>O</span></span>
+									<span class="slot-letter" style="--i:3"><span>U</span><span>U</span></span>
+									<span class="slot-letter" style="--i:4"><span>T</span><span>T</span></span>
+							</a></li>
+							<li class="artists-item"><a href="#artists-section" class="slot-word" aria-label="Artists" target="_self" title="ARTISTS">
+									<span class="slot-letter" style="--i:0"><span>A</span><span>A</span></span>
+									<span class="slot-letter" style="--i:1"><span>R</span><span>R</span></span>
+									<span class="slot-letter" style="--i:2"><span>T</span><span>T</span></span>
+									<span class="slot-letter" style="--i:3"><span>I</span><span>I</span></span>
+									<span class="slot-letter" style="--i:4"><span>S</span><span>S</span></span>
+									<span class="slot-letter" style="--i:4"><span>T</span><span>T</span></span>
+									<span class="slot-letter" style="--i:4"><span>S</span><span>S</span></span>
+							</a></li>
+							<li class="experience-item"><a href="#exp-section" class="slot-word" aria-label="Experience" target="_self" title="EXPERIENCE">
+									<span class="slot-letter" style="--i:0"><span>E</span><span>E</span></span>
+									<span class="slot-letter" style="--i:1"><span>X</span><span>X</span></span>
+									<span class="slot-letter" style="--i:2"><span>P</span><span>P</span></span>
+									<span class="slot-letter" style="--i:3"><span>E</span><span>E</span></span>
+									<span class="slot-letter" style="--i:4"><span>R</span><span>R</span></span>
+									<span class="slot-letter" style="--i:6"><span>I</span><span>I</span></span>
+									<span class="slot-letter" style="--i:7"><span>E</span><span>E</span></span>
+									<span class="slot-letter" style="--i:8"><span>N</span><span>N</span></span>
+									<span class="slot-letter" style="--i:9"><span>C</span><span>C</span></span>
+									<span class="slot-letter" style="--i:10"><span>E</span><span>E</span></span>
+							</a></li>
+							<li class="connect-item"><a href="#connect-section" class="slot-word" aria-label="Connect" target="_self" title="CONNECT">
+									<span class="slot-letter" style="--i:0"><span>C</span><span>C</span></span>
+									<span class="slot-letter" style="--i:1"><span>O</span><span>O</span></span>
+									<span class="slot-letter" style="--i:2"><span>N</span><span>N</span></span>
+									<span class="slot-letter" style="--i:3"><span>N</span><span>N</span></span>
+									<span class="slot-letter" style="--i:4"><span>E</span><span>E</span></span>
+									<span class="slot-letter" style="--i:6"><span>C</span><span>C</span></span>
+									<span class="slot-letter" style="--i:6"><span>T</span><span>T</span></span>
+							</a></li>
+						</ul>
+						<button class="mobile-menu-toggle slot-word" type="button" aria-label="Menu">
+								<span class="slot-letter" style="--i:0"><span>M</span><span>M</span></span>
+								<span class="slot-letter" style="--i:1"><span>E</span><span>E</span></span>
+								<span class="slot-letter" style="--i:2"><span>N</span><span>N</span></span>
+								<span class="slot-letter" style="--i:3"><span>U</span><span>U</span></span>
+						</button>
+					</div>
+			</div>
+		</header>
+		<section class="mobile-menu-overlay">
+			<div class="mobile-menu-nav">
+				<a href="#about-section">About</a>
+				<a href="#artists-section">Artists</a>
+				<a href="#exp-section">Experience</a>
+				<a href="#connect-section">Connect</a>
+			</div>
+		</section>
+		<section class="about-section" id="about-section">
+			<div class="about-sticky">
+
+				<div class="about-content">
+
+				<!-- LEFT: TEXT -->
+					<div class="about-copy">
+
+						<p class="about-kicker">ABOUT HINDO</p>
+
+						<h2 id="aboutTitle">
+						A listening space for people who care about music.
+						</h2>
+
+						<p id="aboutText">
+						HINDO is a record store, listening bar and coffee shop built around
+						intentional listening, vinyl culture and Japanese-inspired design.
+						</p>
+
+						<div class="about-nav">
+						<button class="about-prev" aria-label="Previous">
+							<img src="img/prev.png" alt="">
+						</button>
+
+						<div class="about-count">
+							<span id="aboutIndex">01</span>
+							<span class="divider">/</span>
+							<span>04</span>
+						</div>
+
+						<button class="about-next" aria-label="Next">
+							<img src="img/next.png" alt="">
+						</button>
+						</div>
+
+					</div>
+
+				<!-- RIGHT: DISC -->
+					<div class="about-visual">
+
+						<div class="about-disc" id="aboutDisc">
+
+						<div class="white-disc"></div>
+
+						<img id="aboutImage" src="img/about1.png" alt="">
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</div>
+			</section>
+			<section class="artists-section" id="artists-section">
+
+				<div class="artists-sticky">
+
+					<div class="record-shelf">
+
+						<article class="record-item golden"
+							data-preview="audio/Golden_Hour_Fuji.mp3"
+							data-title="Golden Hour Fuji"
+							data-artist="YUSUKE KAGEYAMA"
+							data-album="Golden Hour Fuji"
+							data-cover="img/golden_hour_fuji.png">
+
+							<div class="record-spine">
+								<img src="img/golden_hour_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/golden_hour_fuji.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										YUSUKE KAGEYAMA
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item midnight"
+							data-preview="audio/midnight_Animation.mp3"
+							data-title="Midnight Animation"
+							data-artist="HAZE MOON"
+							data-album="Midnight Animation"
+							data-cover="img/midnight_animation.png">
+
+							<div class="record-spine">
+								<img src="img/midnight_animation_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/midnight_animation.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										HAZE MOON
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item rain"
+							data-preview="audio/Rain_on_the_Porch_Steps.mp3"
+							data-title="Rain on the Porch Steps"
+							data-artist="SORA KAZE"
+							data-album="Rain on the Porch"
+							data-cover="img/rain_on_the_porch.png">
+
+							<div class="record-spine">
+								<img src="img/rain_on_the_porch_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/rain_on_the_porch.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										SORA KAZE
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item shibuya"
+							data-preview="audio/Shibuya_Crosswalks.mp3"
+							data-title="Shibuya Crosswalks"
+							data-artist="MICHI"
+							data-album="Shibuya Crosswalks"
+							data-cover="img/shibuya_crosswalks.png">
+
+							<div class="record-spine">
+								<img src="img/shibuya_crosswalks_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/shibuya_crosswalks.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										MICHI
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item sidewalk"
+							data-preview="audio/Sidewalk_Serenades.mp3"
+							data-title="Sidewalk Serenades"
+							data-artist="KOJIRO"
+							data-album="Sidewalk Serenades"
+							data-cover="img/sidewalk_serenades.png">
+
+							<div class="record-spine">
+								<img src="img/sidewalk_serenades_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/sidewalk_serenades.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										KOJIRO
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item tokyo"
+							data-preview="audio/Tokyo_Drive.mp3"
+							data-title="Tokyo Drive"
+							data-artist="DJ KAZE"
+							data-album="Tokyo Drive"
+							data-cover="img/Tokyo Drive.png">
+
+							<div class="record-spine">
+								<img src="img/tokyo_drive_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/Tokyo Drive.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										DJ KAZE
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item forest"
+							data-preview="audio/forest_in_deep.mp3"
+							data-title="Forest in Deep"
+							data-artist="AYA"
+							data-album="Forest in Deep"
+							data-cover="img/forest_in_deep.png">
+
+							<div class="record-spine">
+								<img src="img/forest_in_deep_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/forest_in_deep.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										AYA
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item nara"
+							data-preview="audio/spirits_of_nara.mp3"
+							data-title="Spirits of Nara"
+							data-artist="YUKARI"
+							data-album="Spirits of Nara"
+							data-cover="img/spirits_of_nara.png">
+
+							<div class="record-spine">
+								<img src="img/spirits_of_nara_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/spirits_of_nara.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										YUKARI
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+
+						<article class="record-item midShibuya"
+							data-preview="audio/midnight_shibuya.mp3"
+							data-title="Midnight Shibuya"
+							data-artist="REN AOKI"
+							data-album="Midnight Shibuya"
+							data-cover="img/midnight_shibuya.png">
+
+							<div class="record-spine">
+								<img src="img/midnight_shibuya_spine.png" alt="">
+							</div>
+
+							<div class="record-sleeve">
+								<img src="img/midnight_shibuya.png" alt="">
+
+								<div class="vinyl">
+									<div class="vinyl-label">
+										REN AOKI
+									</div>
+								</div>
+							</div>
+
+							<audio preload="metadata"></audio>
+
+						</article>
+
+					</div>
+
+					<!-- PLAYER -->
+
+					<div class="record-player">
+
+						<div class="player-record">
+
+							<img
+								id="playerVinyl"
+								class="player-vinyl"
+								src="img/vynil.png"
+								alt="">
+
+						</div>
+
+						<div class="player-info">
+
+							<div class="player-titles">
+
+								<h3 id="playerTitle">
+									Select a record
+								</h3>
+
+								<p id="playerArtist">
+									—
+								</p>
+
+								<p id="playerAlbum">
+									HINDO RECORDS
+								</p>
+							</div>
+							<button id="playerToggle" class="slot-play">
+								<i class="fa-solid fa-play"></i>
+							</button>
+							<div class="player-status">
+								<div class="player-progress">
+
+									<span id="currentTime">
+										0:00
+									</span>
+
+									<div class="progress-track">
+										<div class="progress-fill"></div>
+									</div>
+
+									<span>
+										0:30
+									</span>
+
+								</div>
+							</div>
+
+						</div>
+
+					</div>
+
+				</div>
+
+			</section>
+			<section class="lp-section footer-section" id="connect-section">
+
+				<div class="lp-face">
+
+					<footer class="footer-content">
+
+						<h2 class="title">CONNECT</h2>
+
+						<form class="reservation-form" id="reservation-form">
+
+							<div class="form-row">
+								<input
+									autocomplete="off"
+									type="text"
+									id="name"
+									name="name"
+									placeholder="Enter your name"
+									required>
+							</div>
+
+							<div class="form-row">
+								<input
+									autocomplete="off"
+									type="email"
+									id="email"
+									name="email"
+									placeholder="Enter your email"
+									required>
+							</div>
+
+							<div class="form-row">
+								<input
+									autocomplete="off"
+									id="eventDate"
+									type="text"
+									name="date"
+									placeholder="EVENT DATE"
+									inputmode="text">
+							</div>
+
+							<div class="form-row">
+								<select id="eventTime" name="time" required>
+									<option value="" disabled selected>EVENT TIME</option>
+								</select>
+							</div>
+
+							<div class="form-row">
+								<select
+									autocomplete="off"
+									id="guests"
+									name="guests"
+									required>
+
+									<option value="" disabled selected>
+										HOW MANY GUESTS?
+									</option>
+
+									<option value="1">1</option>
+									<option value="2">2</option>
+									<option value="3">3</option>
+									<option value="4">4</option>
+									<option value="5">5</option>
+									<option value="6">6</option>
+
+								</select>
+							</div>
+
+							<button
+								type="submit"
+								class="slot-submit"
+								aria-label="Submit"
+								title="RESERVE">
+
+								<span class="slot-letter-submit" style="--i:0"><span>R</span><span>R</span></span>
+								<span class="slot-letter-submit" style="--i:1"><span>E</span><span>E</span></span>
+								<span class="slot-letter-submit" style="--i:2"><span>S</span><span>S</span></span>
+								<span class="slot-letter-submit" style="--i:3"><span>E</span><span>E</span></span>
+								<span class="slot-letter-submit" style="--i:4"><span>R</span><span>R</span></span>
+								<span class="slot-letter-submit" style="--i:5"><span>V</span><span>V</span></span>
+								<span class="slot-letter-submit" style="--i:6"><span>E</span><span>E</span></span>
+
+							</button>
+
+							<div
+								class="reservation-success-message"
+								id="reservationSuccessMessage">
+
+								<p id="reservationMessage"></p>
+
+							</div>
+
+						</form>
+
+						<div class="copy">
+							<p>
+								Made by Luís Queimadela 2026 ® All Rights Reserved
+							</p>
+						</div>
+
+					</footer>
+
+				</div>
+
+			</section>
+			<div class="cursor-ball"></div>
+		<!-- Livraria jQuery -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+		<!-- Livraria bootstrap -->
+		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
+		<script src="assets/bootstrap/js/bootstrap.min.js"></script>
+		<!-- Livraria de animação com o scroll -->
+		<script src="assets/aos/js/aos.js"></script>
+		<!-- Livraria de icons -->
+		<script src="assets/fontawesome/js/all.min.js"></script>
+		<script src="https://cdn.maptiler.com/maptiler-sdk-js/latest/maptiler-sdk.umd.min.js"></script>
+			
+			<!-- importar o meu script -->
+
+		<script src="js/scripts.js"> </script>
+	</body>
+</html>
