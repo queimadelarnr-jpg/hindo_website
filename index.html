@@ -1,559 +1,491 @@
 <!DOCTYPE html>
-<html>
-	<head>
-		<title>HINDO Workshop</title>
-		<meta name="description" content="HINDO Homepage">
-		<meta name="keywords" content="HINDO - Homepage">
-		<meta charset="utf-8">
+<html lang="en-US" class="hindo-crate-root">
+<head><meta charset="UTF-8">
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" type="image/png" href="/hindo_website/wp-content/themes/test/assets/img/favicon.png">
+	<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 
-		<meta name="viewport" content="width=device-width, initial-scale=1">
+	<!-- This site is optimized with the Yoast SEO plugin v28.1 - https://yoast.com/product/yoast-seo-wordpress/ -->
+	<title>HINDO | Vinyl Listening Bar, Coffee &amp; Music</title>
+	<meta name="description" content="HINDO is a vinyl listening bar and coffee space for curated records, resident DJs, events and intentional listening.">
+	<link rel="canonical" href="/hindo_website/">
+	<meta property="og:locale" content="en_US">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="HINDO - Hindo">
+	<meta property="og:description" content="Homepage HINDO. O conteúdo visual é gerido no Personalizador e nos tipos de conteúdo About, Artistas e Experiências.">
+	<meta property="og:url" content="/hindo_website/">
+	<meta property="og:site_name" content="Hindo">
+	<meta name="twitter:card" content="summary_large_image">
+	<script type="application/ld+json" class="yoast-schema-graph">{
+	    "@context": "https:\/\/schema.org",
+	    "@graph": [
+	        {
+	            "@type": "WebPage",
+	            "@id": "\/hindo_website\/",
+	            "url": "\/hindo_website\/",
+	            "name": "HINDO - Hindo",
+	            "isPartOf": {
+	                "@id": "\/hindo_website\/#website"
+	            },
+	            "about": {
+	                "@id": "\/hindo_website\/#organization"
+	            },
+	            "datePublished": "2026-07-28T10:44:26+00:00",
+	            "breadcrumb": {
+	                "@id": "\/hindo_website\/#breadcrumb"
+	            },
+	            "inLanguage": "en-US",
+	            "potentialAction": [
+	                {
+	                    "@type": "ReadAction",
+	                    "target": [
+	                        "\/hindo_website\/"
+	                    ]
+	                }
+	            ]
+	        },
+	        {
+	            "@type": "BreadcrumbList",
+	            "@id": "\/hindo_website\/#breadcrumb",
+	            "itemListElement": [
+	                {
+	                    "@type": "ListItem",
+	                    "position": 1,
+	                    "name": "Home"
+	                }
+	            ]
+	        },
+	        {
+	            "@type": "WebSite",
+	            "@id": "\/hindo_website\/#website",
+	            "url": "\/hindo_website\/",
+	            "name": "Hindo",
+	            "description": "",
+	            "publisher": {
+	                "@id": "\/hindo_website\/#organization"
+	            },
+	            "potentialAction": [
+	                {
+	                    "@type": "SearchAction",
+	                    "target": {
+	                        "@type": "EntryPoint",
+	                        "urlTemplate": "\/hindo_website\/?s={search_term_string}"
+	                    },
+	                    "query-input": {
+	                        "@type": "PropertyValueSpecification",
+	                        "valueRequired": true,
+	                        "valueName": "search_term_string"
+	                    }
+	                }
+	            ],
+	            "inLanguage": "en-US"
+	        },
+	        {
+	            "@type": "Organization",
+	            "@id": "\/hindo_website\/#organization",
+	            "name": "Hindo",
+	            "url": "\/hindo_website\/",
+	            "logo": {
+	                "@type": "ImageObject",
+	                "inLanguage": "en-US",
+	                "@id": "\/hindo_website\/#\/schema\/logo\/image\/",
+	                "url": "\/hindo_website\/wp-content\/uploads\/2026\/07\/logo.png",
+	                "contentUrl": "\/hindo_website\/wp-content\/uploads\/2026\/07\/logo.png",
+	                "width": 247,
+	                "height": 124,
+	                "caption": "Hindo"
+	            },
+	            "image": {
+	                "@id": "\/hindo_website\/#\/schema\/logo\/image\/"
+	            }
+	        }
+	    ]
+	}</script>
+	<!-- / Yoast SEO plugin. -->
 
-		<!-- Livraria Bootstrap -->
-		<link rel="stylesheet" type="text/css" href="assets/bootstrap/css/bootstrap.min.css">
-		<!-- Livraria de animação com o scroll -->
-		<link rel="icon" type="image/png" href="img/favicon.png">
-		<link rel="stylesheet" type="text/css" href="assets/aos/css/aos.css">
-		<link rel="stylesheet" type="text/css" href="assets/fontawesome/css/all.min.css">
 
-		<link rel="stylesheet" type="text/css" href="css/style.css">
-	</head>
-	<body>
-		<header>
-			<div class="nav" id="navbar">
-					<div class="logo-row">
-							<img src="img/logo-left.svg" class="logo-left">
-							<img src="img/logo-right.svg" class="logo-right">
-							<img src="img/logo.svg" class="logo">
-					
-					</div>
-					<div class="menu-list">
-						<ul class="menu">
-							<li class="about-item"><a href="#about-section" class="slot-word" aria-label="About" target="_self" title="ABOUT">
-									<span class="slot-letter" style="--i:0"><span>A</span><span>A</span></span>
-									<span class="slot-letter" style="--i:1"><span>B</span><span>B</span></span>
-									<span class="slot-letter" style="--i:2"><span>O</span><span>O</span></span>
-									<span class="slot-letter" style="--i:3"><span>U</span><span>U</span></span>
-									<span class="slot-letter" style="--i:4"><span>T</span><span>T</span></span>
-							</a></li>
-							<li class="artists-item"><a href="#artists-section" class="slot-word" aria-label="Artists" target="_self" title="ARTISTS">
-									<span class="slot-letter" style="--i:0"><span>A</span><span>A</span></span>
-									<span class="slot-letter" style="--i:1"><span>R</span><span>R</span></span>
-									<span class="slot-letter" style="--i:2"><span>T</span><span>T</span></span>
-									<span class="slot-letter" style="--i:3"><span>I</span><span>I</span></span>
-									<span class="slot-letter" style="--i:4"><span>S</span><span>S</span></span>
-									<span class="slot-letter" style="--i:4"><span>T</span><span>T</span></span>
-									<span class="slot-letter" style="--i:4"><span>S</span><span>S</span></span>
-							</a></li>
-							<li class="experience-item"><a href="#exp-section" class="slot-word" aria-label="Experience" target="_self" title="EXPERIENCE">
-									<span class="slot-letter" style="--i:0"><span>E</span><span>E</span></span>
-									<span class="slot-letter" style="--i:1"><span>X</span><span>X</span></span>
-									<span class="slot-letter" style="--i:2"><span>P</span><span>P</span></span>
-									<span class="slot-letter" style="--i:3"><span>E</span><span>E</span></span>
-									<span class="slot-letter" style="--i:4"><span>R</span><span>R</span></span>
-									<span class="slot-letter" style="--i:6"><span>I</span><span>I</span></span>
-									<span class="slot-letter" style="--i:7"><span>E</span><span>E</span></span>
-									<span class="slot-letter" style="--i:8"><span>N</span><span>N</span></span>
-									<span class="slot-letter" style="--i:9"><span>C</span><span>C</span></span>
-									<span class="slot-letter" style="--i:10"><span>E</span><span>E</span></span>
-							</a></li>
-							<li class="connect-item"><a href="#connect-section" class="slot-word" aria-label="Connect" target="_self" title="CONNECT">
-									<span class="slot-letter" style="--i:0"><span>C</span><span>C</span></span>
-									<span class="slot-letter" style="--i:1"><span>O</span><span>O</span></span>
-									<span class="slot-letter" style="--i:2"><span>N</span><span>N</span></span>
-									<span class="slot-letter" style="--i:3"><span>N</span><span>N</span></span>
-									<span class="slot-letter" style="--i:4"><span>E</span><span>E</span></span>
-									<span class="slot-letter" style="--i:6"><span>C</span><span>C</span></span>
-									<span class="slot-letter" style="--i:6"><span>T</span><span>T</span></span>
-							</a></li>
-						</ul>
-						<button class="mobile-menu-toggle slot-word" type="button" aria-label="Menu">
-								<span class="slot-letter" style="--i:0"><span>M</span><span>M</span></span>
-								<span class="slot-letter" style="--i:1"><span>E</span><span>E</span></span>
-								<span class="slot-letter" style="--i:2"><span>N</span><span>N</span></span>
-								<span class="slot-letter" style="--i:3"><span>U</span><span>U</span></span>
-						</button>
-					</div>
-			</div>
-		</header>
-		<section class="mobile-menu-overlay">
-			<div class="mobile-menu-nav">
-				<a href="#about-section">About</a>
-				<a href="#artists-section">Artists</a>
-				<a href="#exp-section">Experience</a>
-				<a href="#connect-section">Connect</a>
-			</div>
-		</section>
-		<section class="about-section" id="about-section">
+<link rel="dns-prefetch" href="//www.googletagmanager.com">
+
+
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style*=border-color]){border-style:solid}html :where([style*=border-top-color]){border-top-style:solid}html :where([style*=border-right-color]){border-right-style:solid}html :where([style*=border-bottom-color]){border-bottom-style:solid}html :where([style*=border-left-color]){border-left-style:solid}html :where([style*=border-width]){border-style:solid}html :where([style*=border-top-width]){border-top-style:solid}html :where([style*=border-right-width]){border-right-style:solid}html :where([style*=border-bottom-width]){border-bottom-style:solid}html :where([style*=border-left-width]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel="stylesheet" id="contact-form-7-css" href="/hindo_website/wp-content/plugins/contact-form-7/includes/css/styles.css?ver=6.1.6" media="all">
+<link rel="stylesheet" id="hindo-bootstrap-css" href="/hindo_website/wp-content/themes/test/assets/vendor/bootstrap/css/bootstrap.min.css?ver=5.3.8" media="all">
+<link rel="stylesheet" id="hindo-fontawesome-css" href="/hindo_website/wp-content/themes/test/assets/vendor/fontawesome/css/all.min.css?ver=7.0.1" media="all">
+<link rel="stylesheet" id="hindo-theme-css" href="/hindo_website/wp-content/themes/test/assets/css/style.css?ver=1785581854" media="all">
+<script id="jquery-core-js" src="/hindo_website/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="/hindo_website/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="/hindo_website/xmlrpc.php?rsd">
+<meta name="generator" content="WordPress 7.0.2">
+<link rel="shortlink" href="/hindo_website/">
+<meta name="generator" content="Site Kit by Google 1.184.0"></head>
+<body class="home wp-singular page-template page-template-page-templates page-template-homepage page-template-page-templateshomepage-php page page-id-12 wp-embed-responsive wp-theme-test">
+<header class="site-header">
+	<nav class="nav" id="navbar" aria-label="Navegação principal">
+		<div class="menu-list">
+			<ul id="menu-hindo-principal" class="menu"><li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#hero-section" aria-label="Hero" title="Hero"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>H</span><span>H</span></span><span class="slot-letter" style="--i:1/"><span>e</span><span>e</span></span><span class="slot-letter" style="--i:2/"><span>r</span><span>r</span></span><span class="slot-letter" style="--i:3/"><span>o</span><span>o</span></span></span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#about-section" aria-label="About" title="About"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>A</span><span>A</span></span><span class="slot-letter" style="--i:1/"><span>b</span><span>b</span></span><span class="slot-letter" style="--i:2/"><span>o</span><span>o</span></span><span class="slot-letter" style="--i:3/"><span>u</span><span>u</span></span><span class="slot-letter" style="--i:4/"><span>t</span><span>t</span></span></span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#artists-section" aria-label="Artists" title="Artists"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>A</span><span>A</span></span><span class="slot-letter" style="--i:1/"><span>r</span><span>r</span></span><span class="slot-letter" style="--i:2/"><span>t</span><span>t</span></span><span class="slot-letter" style="--i:3/"><span>i</span><span>i</span></span><span class="slot-letter" style="--i:4/"><span>s</span><span>s</span></span><span class="slot-letter" style="--i:5/"><span>t</span><span>t</span></span><span class="slot-letter" style="--i:6/"><span>s</span><span>s</span></span></span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#exp-section" aria-label="Experience" title="Experience"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>E</span><span>E</span></span><span class="slot-letter" style="--i:1/"><span>x</span><span>x</span></span><span class="slot-letter" style="--i:2/"><span>p</span><span>p</span></span><span class="slot-letter" style="--i:3/"><span>e</span><span>e</span></span><span class="slot-letter" style="--i:4/"><span>r</span><span>r</span></span><span class="slot-letter" style="--i:5/"><span>i</span><span>i</span></span><span class="slot-letter" style="--i:6/"><span>e</span><span>e</span></span><span class="slot-letter" style="--i:7/"><span>n</span><span>n</span></span><span class="slot-letter" style="--i:8/"><span>c</span><span>c</span></span><span class="slot-letter" style="--i:9/"><span>e</span><span>e</span></span></span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#connect-section" aria-label="Connect" title="Connect"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>C</span><span>C</span></span><span class="slot-letter" style="--i:1/"><span>o</span><span>o</span></span><span class="slot-letter" style="--i:2/"><span>n</span><span>n</span></span><span class="slot-letter" style="--i:3/"><span>n</span><span>n</span></span><span class="slot-letter" style="--i:4/"><span>e</span><span>e</span></span><span class="slot-letter" style="--i:5/"><span>c</span><span>c</span></span><span class="slot-letter" style="--i:6/"><span>t</span><span>t</span></span></span></a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom current-menu-item current_page_item menu-item-home"><a href="/hindo_website/#legal-section" aria-label="Legal" title="Legal"><span class="slot-word" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>L</span><span>L</span></span><span class="slot-letter" style="--i:1/"><span>e</span><span>e</span></span><span class="slot-letter" style="--i:2/"><span>g</span><span>g</span></span><span class="slot-letter" style="--i:3/"><span>a</span><span>a</span></span><span class="slot-letter" style="--i:4/"><span>l</span><span>l</span></span></span></a></li>
+</ul>			<button class="mobile-menu-toggle slot-word" type="button" aria-label="Abrir menu">
+									<span class="slot-letter" style="--i:0/"><span>M</span><span>M</span></span>
+									<span class="slot-letter" style="--i:1/"><span>E</span><span>E</span></span>
+									<span class="slot-letter" style="--i:2/"><span>N</span><span>N</span></span>
+									<span class="slot-letter" style="--i:3/"><span>U</span><span>U</span></span>
+							</button>
+		</div>
+	</nav>
+</header>
+<section class="mobile-menu-overlay" aria-hidden="true">
+	<nav class="mobile-menu-nav" aria-label="Navegação móvel">
+		<a href="/hindo_website/#hero-section">Hero</a>
+		<a href="/hindo_website/#about-section">About</a>
+		<a href="/hindo_website/#artists-section">Artists</a>
+		<a href="/hindo_website/#exp-section">Experience</a>
+		<a href="/hindo_website/#connect-section">Connect</a>
+		<a href="/hindo_website/#legal-section">Legal</a>
+	</nav>
+</section>
+<main class="crate">
+	<section class="flip-section hero-section" id="hero-section" data-theme="light">
+		<div class="face-front">
+			<div class="hero-banners"></div>
+			<div class="hero-grain"></div>
+			<h1 class="hero-title">HINDO — Vinyl Listening Bar</h1>
+			<img src="/hindo_website/wp-content/themes/test/assets/img/logo.svg" class="hero-logo" alt="Hindo">
+			<p class="hero-placeholder-note">
+				<span class="slot-word slot-word-auto" aria-hidden="true"><span class="slot-letter" style="--i:0/"><span>S</span><span>S</span></span><span class="slot-letter" style="--i:1/"><span>C</span><span>C</span></span><span class="slot-letter" style="--i:2/"><span>R</span><span>R</span></span><span class="slot-letter" style="--i:3/"><span>O</span><span>O</span></span><span class="slot-letter" style="--i:4/"><span>L</span><span>L</span></span><span class="slot-letter" style="--i:5/"><span>L</span><span>L</span></span><span class="slot-space"></span><span class="slot-letter" style="--i:7/"><span>T</span><span>T</span></span><span class="slot-letter" style="--i:8/"><span>O</span><span>O</span></span><span class="slot-space"></span><span class="slot-letter" style="--i:10/"><span>E</span><span>E</span></span><span class="slot-letter" style="--i:11/"><span>X</span><span>X</span></span><span class="slot-letter" style="--i:12/"><span>P</span><span>P</span></span><span class="slot-letter" style="--i:13/"><span>L</span><span>L</span></span><span class="slot-letter" style="--i:14/"><span>O</span><span>O</span></span><span class="slot-letter" style="--i:15/"><span>R</span><span>R</span></span><span class="slot-letter" style="--i:16/"><span>E</span><span>E</span></span></span>			</p>
+		</div>
+		<div class="face-edge"></div>
+	</section>
+
+	<section class="flip-section about-section" id="about-section" data-theme="light">
+		<div class="face-front">
 			<div class="about-sticky">
-
 				<div class="about-content">
-
-				<!-- LEFT: TEXT -->
 					<div class="about-copy">
-
-						<p class="about-kicker">ABOUT HINDO</p>
-
-						<h2 id="aboutTitle">
-						A listening space for people who care about music.
-						</h2>
-
-						<p id="aboutText">
-						HINDO is a record store, listening bar and coffee shop built around
-						intentional listening, vinyl culture and Japanese-inspired design.
-						</p>
-
+						<p class="about-kicker" id="aboutPretitle">ABOUT HINDO</p>
+						<h2 id="aboutTitle">A space for people who care about music.</h2>
+						<p id="aboutText">HINDO is more than a store, bar or coffee shop, built for intentional listening.</p>
 						<div class="about-nav">
-						<button class="about-prev" aria-label="Previous">
-							<img src="img/prev.png" alt="">
-						</button>
-
-						<div class="about-count">
-							<span id="aboutIndex">01</span>
-							<span class="divider">/</span>
-							<span>04</span>
+							<button class="about-prev" aria-label="Anterior"><img src="/hindo_website/wp-content/themes/test/assets/img/prev.png" alt=""></button>
+							<div class="about-count"><span id="aboutIndex">01</span><span class="divider">/</span><span>04</span></div>
+							<button class="about-next" aria-label="Seguinte"><img src="/hindo_website/wp-content/themes/test/assets/img/next.png" alt=""></button>
 						</div>
-
-						<button class="about-next" aria-label="Next">
-							<img src="img/next.png" alt="">
-						</button>
-						</div>
-
 					</div>
-
-				<!-- RIGHT: DISC -->
 					<div class="about-visual">
-
 						<div class="about-disc" id="aboutDisc">
-
-						<div class="white-disc"></div>
-
-						<img id="aboutImage" src="img/about1.png" alt="">
-
+							<div class="white-disc"></div>
+							<img id="aboutImage" src="/hindo_website/wp-content/uploads/2026/07/about1.png" alt="A space for people who care about music.">
 						</div>
-
 					</div>
-
 				</div>
-
 			</div>
-			</section>
-			<section class="artists-section" id="artists-section">
+		</div>
+		<div class="face-edge"></div>
+	</section>
 
-				<div class="artists-sticky">
-
-					<div class="record-shelf">
-
-						<article class="record-item golden"
-							data-preview="audio/Golden_Hour_Fuji.mp3"
-							data-title="Golden Hour Fuji"
-							data-artist="YUSUKE KAGEYAMA"
-							data-album="Golden Hour Fuji"
-							data-cover="img/golden_hour_fuji.png">
-
-							<div class="record-spine">
-								<img src="img/golden_hour_spine.png" alt="">
-							</div>
-
+	<section class="flip-section artists-section" id="artists-section" data-theme="light">
+		<div class="face-front">
+			<div class="artists-sticky">
+				<div class="record-shelf">
+																	<article class="record-item record-1" style="z-index:100001" data-preview="/hindo_website/wp-content/uploads/2026/07/Golden_Hour_Fuji.mp3" data-title="Golden Hour Fuji" data-artist="YUSUKE KAGEYAMA" data-album="Golden Hour Fuji" data-cover="/hindo_website/wp-content/uploads/2026/07/golden_hour_fuji.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/golden_hour_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/golden_hour_fuji.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										YUSUKE KAGEYAMA
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/golden_hour_fuji.png" alt="Golden Hour Fuji — album artwork by YUSUKE KAGEYAMA">
+								<div class="vinyl"><div class="vinyl-label">YUSUKE KAGEYAMA</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item midnight"
-							data-preview="audio/midnight_Animation.mp3"
-							data-title="Midnight Animation"
-							data-artist="HAZE MOON"
-							data-album="Midnight Animation"
-							data-cover="img/midnight_animation.png">
-
-							<div class="record-spine">
-								<img src="img/midnight_animation_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-2" style="z-index:100002" data-preview="/hindo_website/wp-content/uploads/2026/07/Midnight_Animation.mp3" data-title="Midnight Animation" data-artist="HAZE MOON" data-album="Midnight Animation" data-cover="/hindo_website/wp-content/uploads/2026/07/midnight_animation.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/midnight_animation_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/midnight_animation.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										HAZE MOON
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/midnight_animation.png" alt="Midnight Animation — album artwork by HAZE MOON">
+								<div class="vinyl"><div class="vinyl-label">HAZE MOON</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item rain"
-							data-preview="audio/Rain_on_the_Porch_Steps.mp3"
-							data-title="Rain on the Porch Steps"
-							data-artist="SORA KAZE"
-							data-album="Rain on the Porch"
-							data-cover="img/rain_on_the_porch.png">
-
-							<div class="record-spine">
-								<img src="img/rain_on_the_porch_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-3" style="z-index:100003" data-preview="/hindo_website/wp-content/uploads/2026/07/Rain_on_the_Porch_Steps.mp3" data-title="Rain on the Porch Steps" data-artist="SORA KAZE" data-album="Rain on the Porch" data-cover="/hindo_website/wp-content/uploads/2026/07/rain_on_the_porch.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/rain_on_the_porch_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/rain_on_the_porch.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										SORA KAZE
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/rain_on_the_porch.png" alt="Rain on the Porch Steps — album artwork by SORA KAZE">
+								<div class="vinyl"><div class="vinyl-label">SORA KAZE</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item shibuya"
-							data-preview="audio/Shibuya_Crosswalks.mp3"
-							data-title="Shibuya Crosswalks"
-							data-artist="MICHI"
-							data-album="Shibuya Crosswalks"
-							data-cover="img/shibuya_crosswalks.png">
-
-							<div class="record-spine">
-								<img src="img/shibuya_crosswalks_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-4" style="z-index:100004" data-preview="/hindo_website/wp-content/uploads/2026/07/Shibuya_Crosswalks.mp3" data-title="Shibuya Crosswalks" data-artist="MICHI" data-album="Shibuya Crosswalks" data-cover="/hindo_website/wp-content/uploads/2026/07/shibuya_crosswalks.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/shibuya_crosswalks_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/shibuya_crosswalks.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										MICHI
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/shibuya_crosswalks.png" alt="Shibuya Crosswalks — album artwork by MICHI">
+								<div class="vinyl"><div class="vinyl-label">MICHI</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item sidewalk"
-							data-preview="audio/Sidewalk_Serenades.mp3"
-							data-title="Sidewalk Serenades"
-							data-artist="KOJIRO"
-							data-album="Sidewalk Serenades"
-							data-cover="img/sidewalk_serenades.png">
-
-							<div class="record-spine">
-								<img src="img/sidewalk_serenades_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-5" style="z-index:100005" data-preview="/hindo_website/wp-content/uploads/2026/07/Sidewalk_Serenades.mp3" data-title="Sidewalk Serenades" data-artist="KOJIRO" data-album="Sidewalk Serenades" data-cover="/hindo_website/wp-content/uploads/2026/07/sidewalk_serenades.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/sidewalk_serenades_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/sidewalk_serenades.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										KOJIRO
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/sidewalk_serenades.png" alt="Sidewalk Serenades — album artwork by KOJIRO">
+								<div class="vinyl"><div class="vinyl-label">KOJIRO</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item tokyo"
-							data-preview="audio/Tokyo_Drive.mp3"
-							data-title="Tokyo Drive"
-							data-artist="DJ KAZE"
-							data-album="Tokyo Drive"
-							data-cover="img/Tokyo Drive.png">
-
-							<div class="record-spine">
-								<img src="img/tokyo_drive_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-6" style="z-index:100005" data-preview="/hindo_website/wp-content/uploads/2026/07/Tokyo_Drive.mp3" data-title="Tokyo Drive" data-artist="DJ KAZE" data-album="Tokyo Drive" data-cover="/hindo_website/wp-content/uploads/2026/07/Tokyo-Drive.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/tokyo_drive_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/Tokyo Drive.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										DJ KAZE
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/Tokyo-Drive.png" alt="Tokyo Drive — album artwork by DJ KAZE">
+								<div class="vinyl"><div class="vinyl-label">DJ KAZE</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item forest"
-							data-preview="audio/forest_in_deep.mp3"
-							data-title="Forest in Deep"
-							data-artist="AYA"
-							data-album="Forest in Deep"
-							data-cover="img/forest_in_deep.png">
-
-							<div class="record-spine">
-								<img src="img/forest_in_deep_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-7" style="z-index:100006" data-preview="/hindo_website/wp-content/uploads/2026/07/forest_in_deep.mp3" data-title="Forest in Deep" data-artist="AYA" data-album="Forest in Deep" data-cover="/hindo_website/wp-content/uploads/2026/07/forest_in_deep.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/forest_in_deep_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/forest_in_deep.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										AYA
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/forest_in_deep.png" alt="Forest in Deep — album artwork by AYA">
+								<div class="vinyl"><div class="vinyl-label">AYA</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item nara"
-							data-preview="audio/spirits_of_nara.mp3"
-							data-title="Spirits of Nara"
-							data-artist="YUKARI"
-							data-album="Spirits of Nara"
-							data-cover="img/spirits_of_nara.png">
-
-							<div class="record-spine">
-								<img src="img/spirits_of_nara_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-8" style="z-index:100007" data-preview="/hindo_website/wp-content/uploads/2026/07/spirits_of_nara.mp3" data-title="Spirits of Nara" data-artist="YUKARI" data-album="Spirits of Nara" data-cover="/hindo_website/wp-content/uploads/2026/07/spirits_of_nara.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/spirits_of_nara_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/spirits_of_nara.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										YUKARI
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/spirits_of_nara.png" alt="Spirits of Nara — album artwork by YUKARI">
+								<div class="vinyl"><div class="vinyl-label">YUKARI</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
-
-						<article class="record-item midShibuya"
-							data-preview="audio/midnight_shibuya.mp3"
-							data-title="Midnight Shibuya"
-							data-artist="REN AOKI"
-							data-album="Midnight Shibuya"
-							data-cover="img/midnight_shibuya.png">
-
-							<div class="record-spine">
-								<img src="img/midnight_shibuya_spine.png" alt="">
-							</div>
-
+																	<article class="record-item record-9" style="z-index:100008" data-preview="/hindo_website/wp-content/uploads/2026/07/midnight_shibuya.mp3" data-title="Midnight Shibuya" data-artist="REN AOKI" data-album="Midnight Shibuya" data-cover="/hindo_website/wp-content/uploads/2026/07/midnight_shibuya.png">
+							<div class="record-spine"><img src="/hindo_website/wp-content/uploads/2026/07/midnight_shibuya_spine.png" alt="" aria-hidden="true"></div>
 							<div class="record-sleeve">
-								<img src="img/midnight_shibuya.png" alt="">
-
-								<div class="vinyl">
-									<div class="vinyl-label">
-										REN AOKI
-									</div>
-								</div>
+								<img src="/hindo_website/wp-content/uploads/2026/07/midnight_shibuya.png" alt="Midnight Shibuya — album artwork by REN AOKI">
+								<div class="vinyl"><div class="vinyl-label">REN AOKI</div></div>
 							</div>
-
 							<audio preload="metadata"></audio>
-
 						</article>
-
+									</div>
+				<div class="record-player">
+					<div class="player-record"><img id="playerVinyl" class="player-vinyl" src="/hindo_website/wp-content/themes/test/assets/img/vynil.png" alt="" aria-hidden="true"></div>
+					<div class="player-info">
+						<div class="player-titles">
+							<h3 id="playerTitle">Select a record</h3>
+							<p id="playerArtist">—</p>
+							<p id="playerAlbum">HINDO RECORDS</p>
+						</div>
+						<button id="playerToggle" class="slot-play" aria-label="Reproduzir ou parar faixa"><i class="fa-solid fa-play"></i></button>
+						<div class="player-status"><div class="player-progress"><span id="currentTime">0:00</span><div class="progress-track"><div class="progress-fill"></div></div><span>0:30</span></div></div>
 					</div>
+				</div>
+			</div>
+		</div>
+		<div class="face-edge"></div>
+	</section>
 
-					<!-- PLAYER -->
-
-					<div class="record-player">
-
-						<div class="player-record">
-
-							<img
-								id="playerVinyl"
-								class="player-vinyl"
-								src="img/vynil.png"
-								alt="">
-
-						</div>
-
-						<div class="player-info">
-
-							<div class="player-titles">
-
-								<h3 id="playerTitle">
-									Select a record
-								</h3>
-
-								<p id="playerArtist">
-									—
-								</p>
-
-								<p id="playerAlbum">
-									HINDO RECORDS
-								</p>
+	<section class="flip-section experience-section" id="exp-section" data-theme="dark">
+		<div class="face-front">
+			<div class="book-wrap">
+				<div class="book" id="expBook">
+											<div class="book-page" data-page="0">
+							<div class="page-inner">
+								<p class="exp-kicker">THE EXPERIENCE — 01</p>
+								<h2>Late nights, low light, loud vinyl.</h2>
+								<p>Step off the street into a room built entirely around the sound of a needle finding a groove. Every seat faces the speakers, not each other.</p>
 							</div>
-							<button id="playerToggle" class="slot-play">
-								<i class="fa-solid fa-play"></i>
-							</button>
-							<div class="player-status">
-								<div class="player-progress">
-
-									<span id="currentTime">
-										0:00
-									</span>
-
-									<div class="progress-track">
-										<div class="progress-fill"></div>
+						</div>
+											<div class="book-page" data-page="1">
+							<div class="page-inner">
+								<p class="exp-kicker">THE EXPERIENCE — 02</p>
+								<h2>Resident DJs, every weekend.</h2>
+								<p>A rotating cast of local selectors play from open to close — no requests, just curated sets built for a room that actually listens.</p>
+							</div>
+						</div>
+											<div class="book-page" data-page="2">
+							<div class="page-inner">
+								<p class="exp-kicker">THE EXPERIENCE — 03</p>
+								<h2>Coffee by day, cocktails by night.</h2>
+								<p>Mornings are slow pours and quiet crate-digging. Evenings shift into a listening bar, with a short menu built to disappear into the background.</p>
+							</div>
+						</div>
 									</div>
+				<div class="book-dots" id="expDots"></div>
+			</div>
+		</div>
+		<div class="face-edge"></div>
+	</section>
 
-									<span>
-										0:30
-									</span>
+	<section class="flip-section connect-section" id="connect-section" data-theme="dark">
+		<div class="face-front">
+			<div class="lp-face">
+				<footer class="footer-content">
+					<h2 class="title">CONNECT</h2>
+					
+<div class="wpcf7 no-js" id="wpcf7-f8-o1" lang="" dir="ltr" data-wpcf7-id="8">
+<div class="screen-reader-response"><p role="status" aria-live="polite" aria-atomic="true"></p> <ul></ul></div>
+<form action="/hindo/?simply_static_page=1#wpcf7-f8-o1" method="post" class="wpcf7-form init reservation-form" aria-label="Contact form" novalidate="novalidate" data-status="init">
+<fieldset class="hidden-fields-container"><input type="hidden" name="_wpcf7" value="8"><input type="hidden" name="_wpcf7_version" value="6.1.6"><input type="hidden" name="_wpcf7_locale" value=""><input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f8-o1"><input type="hidden" name="_wpcf7_container_post" value="0"><input type="hidden" name="_wpcf7_posted_data_hash" value="">
+</fieldset>
+<div class="form-row">
+	<p><span class="wpcf7-form-control-wrap" data-name="your-name"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" autocomplete="name" aria-required="true" aria-invalid="false" placeholder="Enter your name" value="" type="text" name="your-name"></span>
+	</p>
+</div>
+<div class="form-row">
+	<p><span class="wpcf7-form-control-wrap" data-name="your-email"><input size="40" maxlength="400" class="wpcf7-form-control wpcf7-email wpcf7-validates-as-required wpcf7-text wpcf7-validates-as-email" autocomplete="email" aria-required="true" aria-invalid="false" placeholder="Enter your email" value="" type="email" name="your-email"></span>
+	</p>
+</div>
+<div class="form-row">
+	<p><span class="wpcf7-form-control-wrap" data-name="event-date"><input class="wpcf7-form-control wpcf7-date wpcf7-validates-as-required wpcf7-validates-as-date" aria-required="true" aria-invalid="false" value="" type="date" name="event-date"></span>
+	</p>
+</div>
+<div class="form-row">
+	<p><span class="wpcf7-form-control-wrap" data-name="event-time"><select class="wpcf7-form-control wpcf7-select wpcf7-validates-as-required" aria-required="true" aria-invalid="false" name="event-time"><option value="">EVENT TIME</option><option value="18:00">18:00</option><option value="18:15">18:15</option><option value="18:30">18:30</option><option value="18:45">18:45</option><option value="19:00">19:00</option><option value="19:15">19:15</option><option value="19:30">19:30</option><option value="19:45">19:45</option><option value="20:00">20:00</option><option value="20:15">20:15</option><option value="20:30">20:30</option><option value="20:45">20:45</option><option value="21:00">21:00</option><option value="21:15">21:15</option><option value="21:30">21:30</option><option value="21:45">21:45</option><option value="22:00">22:00</option><option value="22:15">22:15</option><option value="22:30">22:30</option><option value="22:45">22:45</option><option value="23:00">23:00</option></select></span>
+	</p>
+</div>
+<div class="form-row">
+	<p><span class="wpcf7-form-control-wrap" data-name="guests"><select class="wpcf7-form-control wpcf7-select wpcf7-validates-as-required" aria-required="true" aria-invalid="false" name="guests"><option value="">HOW MANY GUESTS?</option><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></span>
+	</p>
+</div>
+<p><button type="submit" class="wpcf7-form-control wpcf7-submit slot-submit" aria-label="Reserve" title="RESERVE"><br>
+<span class="slot-letter-submit" style="--i:0/"><span>R</span><span>R</span></span><br>
+<span class="slot-letter-submit" style="--i:1/"><span>E</span><span>E</span></span><br>
+<span class="slot-letter-submit" style="--i:2/"><span>S</span><span>S</span></span><br>
+<span class="slot-letter-submit" style="--i:3/"><span>E</span><span>E</span></span><br>
+<span class="slot-letter-submit" style="--i:4/"><span>R</span><span>R</span></span><br>
+<span class="slot-letter-submit" style="--i:5/"><span>V</span><span>V</span></span><br>
+<span class="slot-letter-submit" style="--i:6/"><span>E</span><span>E</span></span><br>
+</button><br>
+<span class="wpcf7-spinner"></span>
+</p><div class="wpcf7-response-output" aria-hidden="true"></div>
+</form>
+</div>
+					<div class="copy">
+						<nav class="legal-menu"><ul id="menu-hindo-legal" class="menu"><li id="menu-item-69" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-privacy-policy menu-item-69"><a rel="privacy-policy" href="/hindo_website/index.php/politica-de-privacidade/">Política de Privacidade</a></li>
+<li id="menu-item-70" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-70"><a href="/hindo_website/index.php/politica-de-cookies/">Política de Cookies</a></li>
+</ul></nav>					</div>
+				</footer>
+			</div>
+		</div>
+		<div class="face-edge"></div>
+	</section>
 
-								</div>
-							</div>
-
-						</div>
-
+	<section class="flip-section legal-section" id="legal-section" data-theme="light">
+		<div class="face-front">
+			<div class="legal-stage">
+				<div class="legal-heading">
+					<div>
+						<p class="legal-kicker">HINDO — INFORMATION</p>
+						<h2>LEGAL</h2>
 					</div>
-
+					<p class="legal-updated">Última atualização: 27.07.2026</p>
 				</div>
-
-			</section>
-			<section class="lp-section footer-section" id="connect-section">
-
-				<div class="lp-face">
-
-					<footer class="footer-content">
-
-						<h2 class="title">CONNECT</h2>
-
-						<form class="reservation-form" id="reservation-form">
-
-							<div class="form-row">
-								<input
-									autocomplete="off"
-									type="text"
-									id="name"
-									name="name"
-									placeholder="Enter your name"
-									required>
-							</div>
-
-							<div class="form-row">
-								<input
-									autocomplete="off"
-									type="email"
-									id="email"
-									name="email"
-									placeholder="Enter your email"
-									required>
-							</div>
-
-							<div class="form-row">
-								<input
-									autocomplete="off"
-									id="eventDate"
-									type="text"
-									name="date"
-									placeholder="EVENT DATE"
-									inputmode="text">
-							</div>
-
-							<div class="form-row">
-								<select id="eventTime" name="time" required>
-									<option value="" disabled selected>EVENT TIME</option>
-								</select>
-							</div>
-
-							<div class="form-row">
-								<select
-									autocomplete="off"
-									id="guests"
-									name="guests"
-									required>
-
-									<option value="" disabled selected>
-										HOW MANY GUESTS?
-									</option>
-
-									<option value="1">1</option>
-									<option value="2">2</option>
-									<option value="3">3</option>
-									<option value="4">4</option>
-									<option value="5">5</option>
-									<option value="6">6</option>
-
-								</select>
-							</div>
-
-							<button
-								type="submit"
-								class="slot-submit"
-								aria-label="Submit"
-								title="RESERVE">
-
-								<span class="slot-letter-submit" style="--i:0"><span>R</span><span>R</span></span>
-								<span class="slot-letter-submit" style="--i:1"><span>E</span><span>E</span></span>
-								<span class="slot-letter-submit" style="--i:2"><span>S</span><span>S</span></span>
-								<span class="slot-letter-submit" style="--i:3"><span>E</span><span>E</span></span>
-								<span class="slot-letter-submit" style="--i:4"><span>R</span><span>R</span></span>
-								<span class="slot-letter-submit" style="--i:5"><span>V</span><span>V</span></span>
-								<span class="slot-letter-submit" style="--i:6"><span>E</span><span>E</span></span>
-
-							</button>
-
-							<div
-								class="reservation-success-message"
-								id="reservationSuccessMessage">
-
-								<p id="reservationMessage"></p>
-
-							</div>
-
-						</form>
-
-						<div class="copy">
-							<p>
-								Made by Luís Queimadela 2026 ® All Rights Reserved
-							</p>
-						</div>
-
-					</footer>
-
+				<div class="legal-scroll" tabindex="0" aria-label="Políticas legais">
+					<div class="legal-grid">
+						<article class="legal-panel">
+							<p class="legal-number">01</p>
+							<h3 class="legal-panel-title">Política de Privacidade</h3>
+							<div class="legal-copy"><h3>Dados que tratamos</h3>
+<p>A HINDO pode tratar os dados fornecidos em reservas e contactos, incluindo nome, endereço de email, data, hora e número de convidados, bem como dados técnicos essenciais à segurança e ao funcionamento do website.</p>
+<h3>Finalidades e fundamento</h3>
+<p>Os dados são utilizados para gerir pedidos e reservas, responder a comunicações, cumprir obrigações legais e proteger o website. O tratamento pode basear-se em diligências pré-contratuais, cumprimento legal, interesses legítimos ou consentimento, conforme aplicável.</p>
+<h3>Conservação e destinatários</h3>
+<p>Conservamos os dados apenas durante o período necessário às finalidades indicadas e aos prazos legais. Poderão ter acesso prestadores técnicos sujeitos a deveres de confidencialidade ou autoridades quando a lei o exija. A HINDO não vende dados pessoais.</p>
+<h3>Os seus direitos</h3>
+<p>Pode solicitar informação, acesso, retificação, apagamento, limitação, portabilidade ou oposição e retirar o consentimento quando este seja o fundamento. Pode também apresentar reclamação à Comissão Nacional de Proteção de Dados.</p>
+<h3>Contacto</h3>
+<p>Para exercer direitos ou colocar uma questão sobre privacidade, utilize o formulário da secção Connect.</p>
+</div>
+						</article>
+						<article class="legal-panel">
+							<p class="legal-number">02</p>
+							<h3 class="legal-panel-title">Política de Cookies</h3>
+							<div class="legal-copy"><h3>Que cookies utilizamos</h3>
+<p>Os cookies são pequenos ficheiros guardados no dispositivo. A HINDO pode utilizar cookies estritamente necessários para segurança, navegação, funcionamento dos formulários e conservação das escolhas de privacidade.</p>
+<h3>Cookies opcionais</h3>
+<p>Cookies de preferências, medição de audiência ou serviços externos apenas devem ser utilizados quando aplicável e depois da sua escolha. A recusa destes cookies não impede o acesso às funções essenciais do website.</p>
+<h3>Prazo e terceiros</h3>
+<p>Alguns cookies terminam ao fechar o navegador; outros permanecem pelo período indicado no gestor de consentimento. Serviços integrados podem definir os seus próprios cookies e devem ser identificados nesse gestor.</p>
+<h3>Como gerir</h3>
+<p>Pode aceitar, recusar ou alterar as escolhas através do gestor de cookies, quando disponível, e eliminar ou bloquear cookies nas definições do navegador. O bloqueio de cookies necessários pode limitar algumas funcionalidades.</p>
+<h3>Alterações</h3>
+<p>Esta política pode ser atualizada para refletir alterações técnicas, legais ou nos serviços utilizados.</p>
+</div>
+						</article>
+					</div>
 				</div>
-
-			</section>
-			<div class="cursor-ball"></div>
-		<!-- Livraria jQuery -->
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-		<!-- Livraria bootstrap -->
-		<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.11.8/umd/popper.min.js"></script>
-		<script src="assets/bootstrap/js/bootstrap.min.js"></script>
-		<!-- Livraria de animação com o scroll -->
-		<script src="assets/aos/js/aos.js"></script>
-		<!-- Livraria de icons -->
-		<script src="assets/fontawesome/js/all.min.js"></script>
-		<script src="https://cdn.maptiler.com/maptiler-sdk-js/latest/maptiler-sdk.umd.min.js"></script>
-			
-			<!-- importar o meu script -->
-
-		<script src="js/scripts.js"> </script>
-	</body>
+			</div>
+		</div>
+		<div class="face-edge"></div>
+	</section>
+</main>
+<p class="site-credit">Made by Luís Queimadela 2026 ® All Rights Reserved</p>
+<div class="page-arrow-cursor" id="pageArrowCursor"><i class="fa-solid fa-arrow-right"></i></div>
+<div class="cursor-ball" aria-hidden="true"></div>
+<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/hindo/*"},{"not":{"href_matches":["/hindo/wp-*.php","/hindo/wp-admin/*","/hindo/wp-content/uploads/*","/hindo/wp-content/*","/hindo/wp-content/plugins/*","/hindo/wp-content/themes/test/*","/hindo/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+<script id="wp-hooks-js" src="/hindo_website/wp-includes/js/dist/hooks.min.js?ver=7496969728ca0f95732d"></script>
+<script id="wp-i18n-js" src="/hindo_website/wp-includes/js/dist/i18n.min.js?ver=781d11515ad3d91786ec"></script>
+<script id="wp-i18n-js-after">
+wp.i18n.setLocaleData( { 'text direction\u0004ltr': [ 'ltr' ] } );
+//# sourceURL=wp-i18n-js-after
+</script>
+<script id="swv-js" src="/hindo_website/wp-content/plugins/contact-form-7/includes/swv/js/index.js?ver=6.1.6"></script>
+<script id="contact-form-7-js-before">
+var wpcf7 = {
+    "api": {
+        "root": "\/hindo_website\/index.php\/wp-json\/",
+        "namespace": "contact-form-7\/v1"
+    }
+};
+//# sourceURL=contact-form-7-js-before
+</script>
+<script id="contact-form-7-js" src="/hindo_website/wp-content/plugins/contact-form-7/includes/js/index.js?ver=6.1.6"></script>
+<script id="hindo-bootstrap-js" src="/hindo_website/wp-content/themes/test/assets/vendor/bootstrap/js/bootstrap.bundle.min.js?ver=5.3.8"></script>
+<script id="hindo-theme-js-extra">
+var hindoTheme = {"homeUrl":"/hindo_website/","aboutSlides":[{"pretitle":"ABOUT HINDO","title":"A space for people who care about music.","text":"HINDO is more than a store, bar or coffee shop, built for intentional listening.","image":"/hindo_website/wp-content/uploads/2026/07/about1.png"},{"pretitle":"ABOUT HINDO","title":"A warm room for convos and DJ sessions.","text":"Residents and guests share vinyl selections and thoughts throughout the week.","image":"/hindo_website/wp-content/uploads/2026/07/about2.png"},{"pretitle":"ABOUT HINDO","title":"Curated records, not endless shelves.","text":"The place where Japanese jazz, soul, house and hip hop scenes merge in underground culture.","image":"/hindo_website/wp-content/uploads/2026/07/about3.png"},{"pretitle":"ABOUT HINDO","title":"Coffee, records and slow afternoons.","text":"A space designed to make people stay a little longer, share and meet souls on the same wavelength.","image":"/hindo_website/wp-content/uploads/2026/07/about4.png"}]};
+//# sourceURL=hindo-theme-js-extra
+</script>
+<script id="hindo-theme-js" src="/hindo_website/wp-content/themes/test/assets/js/scripts.js?ver=1785414672"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"/hindo_website/wp-includes/js/wp-emoji-release.min.js?ver=7.0.2"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(window._wpemojiSettings=a,"wpEmojiSettingsSupports"),s=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(o,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const a=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===a[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,a){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!a(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,a){let r;const o=(r="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),s=(o.textBaseline="top",o.font="600 32px Arial",{});return e.forEach(e=>{s[e]=t(o,e,n,a)}),s}function r(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}a.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(o));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(s),u.toString(),c.toString(),p.toString()].join(",")+"));",a=new Blob([e],{type:"text/javascript"});const r=new Worker(URL.createObjectURL(a),{name:"wpTestEmojiSupports"});return void(r.onmessage=e=>{i(n=e.data),r.terminate(),t(n)})}catch(e){}i(n=f(s,u,c,p))}t(n)}).then(e=>{for(const n in e)a.supports[n]=e[n],a.supports.everything=a.supports.everything&&a.supports[n],"flag"!==n&&(a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&a.supports[n]);var t;a.supports.everythingExceptFlag=a.supports.everythingExceptFlag&&!a.supports.flag,a.supports.everything||((t=a.source||{}).concatemoji?r(t.concatemoji):t.wpemoji&&t.twemoji&&(r(t.twemoji),r(t.wpemoji)))});
+//# sourceURL=/hindo_website/wp-includes/js/wp-emoji-loader.min.js
+</script>
+</body>
 </html>
